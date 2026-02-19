@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIREMA - The Fire Horse Stampede</title>
+    <style>
+        :root { --fire-red: #cc0000; --gold: #ffd700; --dark: #0a0a0a; }
+        body { background: var(--dark); color: white; font-family: 'Arial', sans-serif; margin: 0; text-align: center; }
+        header { padding: 50px 20px; background: linear-gradient(to bottom, #4a0000, var(--dark)); }
+        h1 { color: var(--gold); font-size: 3rem; margin: 0; text-shadow: 2px 2px 10px var(--fire-red); }
+        .chinese { font-size: 2rem; color: white; display: block; margin-bottom: 10px; }
+        .hero-img { width: 300px; border-radius: 50%; border: 5px solid var(--gold); box-shadow: 0 0 30px var(--fire-red); margin: 20px 0; }
+        .chat-section { background: #1a1a1a; padding: 40px 20px; border-top: 2px solid var(--gold); }
+        .chat-box { max-width: 600px; margin: 0 auto; background: #000; height: 400px; border-radius: 15px; border: 1px solid var(--fire-red); overflow: hidden; }
+        .btn { background: var(--gold); color: black; padding: 15px 30px; font-weight: bold; text-decoration: none; border-radius: 30px; display: inline-block; margin: 10px; transition: 0.3s; }
+        .btn:hover { transform: scale(1.1); background: white; }
+        .ca-box { background: #222; padding: 15px; border: 1px dashed var(--gold); display: inline-block; margin-top: 20px; font-family: monospace; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<header>
+    <span class="chinese">火馬</span>
+    <h1>FIREMA</h1>
+    <p>The Year of the Fire Horse Stampede has begun!</p>
+    <img src="TU-IMAGEN-JPG-ACA.jpg" alt="Fire Horse" class="hero-img">
+    <br>
+    <a href="#" class="btn">BUY ON FOUR.MEME</a>
+    <a href="#" class="btn">LIVE CHART</a>
+    <div class="ca-box" onclick="copyCA()">CA: 0x... (Click to copy)</div>
+</header>
+
+<section class="chat-section">
+    <h2>COMMUNITY STAMPEDE 🐎💬</h2>
+    <p>Join the conversation. No filters, just fire.</p>
+    
+    <div class="chat-box">
+        <script async src="https://telegram.org/js/telegram-widget.js?22" data-telegram-discussion="TU_CANAL_DE_TELEGRAM" data-comments-limit="5" data-color="E22F38" data-dark="1"></script>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 FIREMA - Built for the Herd. 🔥</p>
+</footer>
+
+<script>
+    function copyCA() {
+        alert("Contract Address Copied!");
+    }
+</script>
+
+</body>
+</html>
